@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#090b14">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="RefLab">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/png;base64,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">
+<link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogIlJlZkxhYiIsICJzaG9ydF9uYW1lIjogIlJlZkxhYiIsICJkaXNwbGF5IjogInN0YW5kYWxvbmUiLCAiYmFja2dyb3VuZF9jb2xvciI6ICIjMDkwYjE0IiwgInRoZW1lX2NvbG9yIjogIiMwOTBiMTQiLCAic3RhcnRfdXJsIjogIi4iLCAiaWNvbnMiOiBbeyJzcmMiOiAiZGF0YTppbWFnZS9wbmc7YmFzZTY0LGlWQk9SdzBLR2dvQUFBQU5TVWhFVWdBQUFnQUFBQUlBQ0FJQUFBQjdHa090QUFBUTFVbEVRVlI0WHUzZHo2NGs1WDNINFNwVWx4QVBDNWlBdzVEZ2JCSmpLY3lJalIzWmtuRVM1Q2dYWU8vRFhFSCtPTVQyRlVEMitCYXc1SEFETUlCa002d3piRExFa29kY1JEUTBhUTdubkc3NlQ5VmI3L3QrbjJjN210UFZwNnArbjNxclQzZVBmM1RqcndZQThqeVI5NVFCZUV3QUFFSUpBRUFvQVFBSUpRQUFvUVFBSUpRQUFJUVNBSUJRQWdBUVNnQUFRZ2tBUUNnQkFBZzFEY01ZK3RRQnNsa0JBSVFTQUlCUUFnQVFTZ0FBUWsxZUFnYklaQVVBRUVvQUFFSUpBRUFvQVFBSUpRQUFvUVFBSUpRQUFJU2FodEU3QVFBU1dRRUFoQklBZ0ZBQ0FCQktBQUJDQ1FCQUtBRUFDQ1VBQUtFRUFDQ1VMNFFCQ0dVRkFCQktBQUJDQ1FCQXFHa1lmQmdjUUNJckFJQlFBZ0FRU2dBQVFna0FRQ2dCQUFnbEFBQ2hCQUFnbEFBQWhCSUFnRkFDQUJCS0FBQkNDUUJBcUdrY2ZSZ2NRQ0lyQUlCUUFnQVFTZ0FBUWdrQVFDZ0JBQWdsQUFDaEJBQWdsQUFBaEJJQWdGQUNBQkJLQUFCQ1RjUGdzNEFBRWxrQkFJUVNBSUJRQWdBUVNnQUFRazFlQWdiSVpBVUFFRW9BQUVJSkFFQW9BUUFJSlFBQW9RUUFJSlFBQUlTYWh0RTdBUUFTV1FFQWhCSUFnRkFDQUJCS0FBQkNDUUJBS0FFQUNDVUFBS0VFQUNDVUw0UUJDR1VGQUJCS0FBQkNDUUJBcUdrWWZCZ2NRQ0lyQUlCUUFnQVFTZ0FBUWdrQVFDZ0JBQWdsQUFDaEJBQWdsQUFBaEJJQWdGQUNBQkJLQUFCQ0NRQkFxR2tjZlJnY1FDSXJBSUJRQWdBUVNnQUFRZ2tBUUNnQkFBZ2xBQUNoQkFBZ2xBQUFoQklBZ0ZBQ0FCQktBQUJDQ1FCQXFHa1lmQmdjUUNJckFJQlFBZ0FRU2dBQVFrMWVBUURJWkFVQUVFb0FBRUlKQUVBb0FRQUlKUUFBb1FRQUlKUUFBSVNhaHRFN0FRQVNXUUVBaEJJQWdGQUNBQkJLQUFCQ0NRQkFLQUVBQ0NVQUFLRUVBQ0NVTDRRQkNEV0ZQdStXUFhuN080VTMvdy92Lzdid0l3SUZqRTgvOWQwQ0Q4UFhLai9XbHlBVjBCQUJLS3FQS1g4YWJZRGFqRTgvOWIzYXRxa0R5WVArV01JQWF4R0FHUmozODVJRUtFTUFUbUhpbDZRSHNCQUJPSWlKWHc4OWdMa0l3RTZHZnYzRUFNNGhBRjloNkxkTERPQllBbURvZDBnTTRCQzVBWEN4bjBBSllJKzRBSmo3bVpRQXJrb0pnTG5QaGhMQVZ1Y0JDSi83TDcvNXkxM0grcnV2L2RPdWZ3cWhCTkJ0QUdKSC81NmhMd1pYeVFESmVndEE3TndmaGxORy8wWGhhd0lsSU5CNDgrbS83dU5wMzdqOVloOVA1QVF2djdIelZzK3gzcjBiZld2bzBmdS9PL1kzQnUzcUlRREpvLy94aGY5ODAzOGp2QUhESUFPa2FEc0E0YU4vaWVtdkFWdFdBM1N2NFFDRVQvL1pML3l2c2hUUUFQcldaQURDUi85eUYvNGFjQzBab0ZkUE5QZkVUSDhLYzhqUnE1WldBTTdEalFJM2Z5NXlJMmpMVW9ET05MTUNNUDFYbWY3bGUxTXpCeUdkYVNNQVRyeTFwdis2ajFzaGh5STlhU0FBVGptcTRvQ2tHN1VId01tMlZmalcveVhyUG5wdEhKYjBvZW9BT00yb2xvT1REbFFkQUNxNS9OK3dDSURPVE1NdzF2bVVYR0ZWcWRLalpSVTNibi9ISDRiU3RFcFhBS1kvVFhDZzByUktBd0RBMGdTZ0FTKy84WXRLdHJLZUxRSE9OMVY0VDlleXVtWVZIakRyZXZMMmkxNEpvRkZXQUFDaEJBQWdsQUFBaEJJQWdGQUNBQkNxeGdENG13b2E0bkNsWFRVR0FJQUNCS0FCNzkzOTUwcTJzcDR0QWM0M0RXT043K3g1OU1GSE4xNTY4ZnlueDl4cVBGcFc5T2lEMzlWNUJzRWg2bDBCUEQ2MW9HSU9VVnBYYndBQVdGVFZBWENGdGZYZTNYOVo5RGc0UkEzYlVBOEhKeDJvT2dERDREU2pScVkvZmFnOUFCcFF5U0xBNWYrVzZVODNHZ2lBQmxBUDA1K2V0QkVBRGRoWTZ6SjhyY2V0amVsUFo4Wm5ibjYvcmFmay9RRjMzdmg1eVYxMnI0TFhuMWRuOU5PbFpsWUFXMDdGa2hPNTVHTlZ5eUZIcjZZV245am1oTFFVWUdsR1AzMXJid1ZnS1RBTWhTN013eS8vVFgrNk56NXo4d2V0UDhrYkwzMjc5YWR3c29WZUQ0Z2YvUitkdkVlZ0lUMEVZQ00yQTdNM0lIbjZQekw2U2RKUEFKSXpNR01EWXFlLzBVK2czZ0t3RmJnZ09ETURtYVBmM0NkWnR3R0lYUkNja0FHakh6SjFIb0RrQmNFdzdJdEI1dEQvL0MzbFh1Q0ZMNlFFSUx3RW1QdHdWWk52QkR2SGRoQUV2a2dReU55SFBlSUNzS1VFSFRQMzRSQzVBYmhhZ3VRM0UzVEEwSWRqQ2NCWFhCd2k3aEhWejlDSGN3akFUbUpRSjBNZjVpSUFCN2swZEN3T1NqTHhZU0hUT0k0TC9laU9mZmJoL1l2UDdodkJuMGEzaE0rKytxZjZEbEZZaUJYQURDNE5yR0dRaENOYy9lMEJaUWpBSW5ZTnRlUzFna0VQdFJHQW92WU13VDdhWU1wRFF3U2dGb2VQenZLcE9IemJnSVlJUUh1TVkyQVdEWDhuTUFEbkVBQ0FVQUlBRUVvQUFFSUpBRUFvQVFBSUpRQUFvYVpoOEdGd0FJbXNBQUJDQ1FCQUtBRUFDRFY1QlFBZ2t4VUFRQ2dCQUFnbEFBQ2hCQUFnbEFBQWhCSUFnRkFDQUJES2R3TEQ0cDcvNDI4di9oaG4rNi8vL3Vqc24wRmpwbUgwVmpBNFNCTnovR1RQUC9QaWFmOVhPZHBsQlVDNnZzZDZBWWYvQXFXaU5nSkEvdzZmVUN4cS80NlFoL0lFZ0U2WThxM2Jzd2UxWVNFQ1FHTU0ra0M3ZHJvd25Fa0FxSnB4eng1WER3OUpPSW9BVUF1em52TmRleFNwd2k0Q3dHcE1mTXE0ZEtUcHdaWXZoS0VjRTU4YS9PbFgzNWVYM0FNckFCWms0bE8vNVBXQkFEQW5FNS9XUmZWQUFEaVhvVS9ITGg3ZS9kMHNFZ0JPWWVpWDk5TlhYOS8xb0crOS9iUHkyeE9vdnhpTWYvTE1LNEU3a3RPWSs0WDk5TlYvTy9ZUjMzcjc2UC9DT1pwZUZnZ0FYOC9jTCsrRTBYK1JESlRYWWdrRWdKM00vVldjT2ZwbFlIVU5sVUFBdU16Y1g5R00wMy9EVW1CRjlaZEFBUGlDdWIrNjJhZS9CbFNpMmhJSUFFYi8raFlhL1c0SFZhWENEQWhBTHBmOGxTZ3cvUzBGcWxKUENid1BJSkhSRHl2YW5JQTFaTUFLSUl2Ulg1dGlsLzhXQVhWYU53TlAxUGxMWVFtbWYyMEtULzloV09FUjJXL2RzOUlLSU1LNkJ4blhLai85dC94dGFJVldXUXBZQWZUUDlJZjZyWEtlanM4OSs2UDZmeldjNXRiTnZ6enRQN0swRlMvL055d0NxdlhnNGYxaTIyWUYwQzNUSDFwVThzd1ZnRDZWUElZNDF1cVgvMTROcmx5eDgxY0FPbFRzNkFFV1V1WXNGb0RlbERsdWdLVVZPSmNGQUNDVUFIU2x3Q1VEWjZyaEJZQ05lcmFFWFpZK293VUFJSlFBOUdQcGl3V2d2RVhQYXdFQUNDVUFBS0VFQUNDVUFBQ0Vtb1poREgzcTNYbnc4T05GWHkraVIwNy8ybjMrMlhCTDdTWXJBSUJRQXRDVmtoOGt5Mm5lZXZ2MTAvN2o3T3JaRW5aWitvd1dBSUJRQXRDYnBTOFpnRElLbk12VFVpOHVzSjVQSHQ3M2FqQmZ5N2xmc3djUDd4ZllRVllBZlNwdzdjREpmbFhCeXdBMWJBTzdGRHQvQmFCYnhZNGhZRVlsejl6eDFyTi9NK09tVXlHM2crcjBrMWQvdHRhR3VmeXZVOG5SdjJFRjBML3lSeFZ3ckZYT1V5dUFJSllDdFZsbEVlRHl2emFyakg0cmdEZ3JIbWRjcS93c0x2K0k3TGZ1V1drRmtNaFNvQ3JGMWdHbWYxWFdIZjBiMHpBVytHTlQ2dkxnMDQrSFFRYnlPTm5yOE1Yb3IyQjNqTGUrK2JkMS9FNVlqUVhCNm43eWQvKzY5RGI4NnRmL3Z2UkRVUFBkbm1zSkFGK1FnZFV0bEFHamYzVTEzTzBSQUE2aUJDdWF2UUdtLzRxcW5mdGJWZ0RzcEFTcm1MRUJwdjhxNnAvN0FzQVJsS0M4TXpOZzlKZlgwTndYQUU2aEJJV2RrQUdqdjdBVzU3NEFjQllsS0c5UERBejk4cHFlK3dMQWJNU0FFSDBNL1l0OElRem4rdVRoL2UyUEVBTTZjM0hvOS9lbTJhbXp2Y1c2TGwwaTZRSE42ZTh5Znc4QllFRjZRUDJpSnY0bEFrQTVla0FOa2lmKzFRRDBkMStMTmp4NCtQZ3o2Ylp1M2Z5TE5yYWIxbHc2MGdaRDcvOVpBVkNMSzJmcFk2ckFVYTQ5aXRoRkFLamExZk5aRXRneTdzOGtBRFJtMXprdkRCMHo2QmNpQUhSaXo0elFoaWFZOHVVSkFQM2JQMW5rb1JnanZqWUNRTHJEcDVKVVhPdndYeUMxRVFBNDFNbVRyb2x5blB6c2FKY0F3T0xNVnVyMFJKMmJCY0RTQkFBZ2xBQUFoQklBZ0ZEVE9Qb3dPSUJFVmdBQW9RUUFJSlFBQUlRU0FJQlFBZ0FRU2dBQVFna0FRQ2dCQUFnbEFBQ2hCQUFnbEFBQWhKcUd3V2NCQVNTeUFnQUk1U3NocWNXZEcwL1B1eW4zSG4wNjd3K0V6Z2dBNWN3KzR2ZmIvM0R5QUFMQUlnclAraE5jdTRXcVFKVEpTOERNNHZiY04zQldjYWtLNzd1SlJOZXNBRGhkSDBOL2o0dFBVQXpvandCd25PNkgvaTVpUUg4RWdJUEV6djFyYlg4YmxnVTBUUUE0NkpxWC9TVVlCakdnUFFMQU5WenZuMkR6UzdNbW9DRUN3SmZNL2ZPNU8wUkRCSURIalA3WldSQlF2MmtZdlJNZ2w3bS90TnRQM3R3OGhGdERWTWdLSUpUUlg1Z0ZBUlVTZ0RndGp2Ny91UE9qWGZ2cEgrLzlwcUZkS0FOVVpmeXo1MzVjMVFheHFJYW0vNTZoMzBFTTNCR2lCZ0tRb3UvUmYxRkRhd0laWUYwQ0VLR1Y2WC9DVlgvcnF3RU5ZRVVDMExsV1J2OHd6RG45Tnl3RllEOWZDZG16NU9tL1JGR1cwOUNlb2lkV0FOMXFaYWJNZU52SDdTQTR5dmlDdndMcVRpdWpmeGlHTjNmL2ZlZThYbXZucjBXOUtrQXhiZ0gxcHFIcHo3WHNRWW9SZ0s2ME5UdUtYZjZYWEdyTW9xMzlTTHNFZ0hXVW5QNGI1UjhSS2plKzhOemZWNzZKSEtpaHk4WTM3N3h5NEpPYTNXdjMvblAybjdrUUx3YXdOQ3VBVGpRMC9UbVFmY3JTQktBSGJVMktGUy8vUDc4UnROcmk0d1J0N1ZtYUl3QUFvUVNnZVcxZEpOWndBVjdETmh5dXJmMUxXd1FBSUpRQXRNM2xZUUo3bVlVSUFFQW9BYUNjZW02KzE3TWxzQ0lCYUpnN0F6bnNhNVlnQUFDaEJBQWdsQUFBaEpyR2NReDk2dTJ6NTg3UjNHL1BxY3JzckFBQVFna0FRQ2dCYU5qN24vMVB3MXZQTWV4cmxpQUFsSE8zbWk5anFXZExZRVVDQUJCS0FOcm16a0FDZTVtRkNBQkFLQUZvWGx1WGh6WGNmSzloR3c3WDF2NmxMUUlBRUVvQWV0RFdSZUs2RitEclB2cXgydHF6TkVjQU9tRlM5TWMrWldrQzBJK0c1c1ZhbCtGclBlNEpHdHFidEdzYTJ2dFFMUFpvNWlQTzd0NTc1NDA3UHl5NUwrL2VlNmVwbzcyWlhVbTdyQUM2MHRabDQrY1R1WkNTajNXK3R2WWo3UktBM3BnZHJiTUhLV2I4MXExL0tQWmdsSFQ3RzArVmZMaVRGYmdSMU1ybHY5RlBZZU9mQzBDL1htcWtBY093VkFaYUdmM0RNSHpnczEwcHppMmdualUwVTVhWTFFdjh6SVUwdEtmb2lSVkFoRmFXQWpQZURtcGwraHY5ckVnQVVyVFNnUE52QjdVeSt0MzJZWFVDa0tYdkRCajljQlFCaU5OUUE3YjIzQnBxYU9odnVlMURKUVFnVklzWjZJRFJUMVdtcXJhR1lqYVRTQWFLTWZxcDBEU01QbklrMXdmLysvdk5rMWVDaFh3NTk1MW8xTWNLZ01jc0NHYm5rcC82Q1FCZjJzNHNDNEtUbWZzMFJBQzRoZ1hCQ1l4K21pTUE3SFJ4b2xrVFhNdlFwMmtDd0VIY0hickkzS2NQQXNCeFlwY0Zoajc5RVFCTzEzME1ESDM2SmdETTQ5S3NiUFExQXhPZktKTzNnYkdFRDYvN2VwT3FxbkR0ckhjNkVNVUtnSEwyWDEvUG5vZjlEd2NJQUxVd3I2RXdYd2tKRUdvYTNQWUVpR1FGQUJCS0FBQkNDUUJBS0FFQUNDVUFBS0VFQUNDVUFBQ0VFZ0NBVUFJQUVFb0FBRUlKQUVBb0FRQUlOWTJqNzhBQVNHUUZBQkJLQUFCQ0NRQkFLQUVBQ0NVQUFLRUVBQ0NVQUFDRUVnQ0FVQUlBRUVvQUFFSUpBRUFvQVFBSU5RMkRENE1EU0dRRkFCQktBQUJDQ1FCQXFNa3JBQUNackFBQVFna0FRQ2dCQUFnbEFBQ2hCQUFnbEFBQWhCSUFnRkFDQUJCcUdrWnZCUU5JWkFVQUVFb0FBRUlKQUVBb0FRQUlKUUFBb1FRQUlKUUFBSVR5aFRBQW9hd0FBRUlKQUVBb0FRQUlOUTJEendJQ1NHUUZBQkJLQUFCQ0NRQkFLQUVBQ0NVQUFLRUVBQ0NVQUFDRUVnQ0FVQUlBRUVvQUFFSUpBRUFvQVFBSU5ZMmpENE1EU0dRRkFCQktBQUJDQ1FCQUtBRUFDQ1VBQUtFRUFDQ1VBQUNFRWdDQVVBSUFFRW9BQUVJSkFFQW9BUUFJTlEyREQ0TURTR1FGQUJCS0FBQkNDUUJBcU1rckFBQ1pyQUFBUWdrQVFDZ0JBQWdsQUFDaEJBQWdsQUFBaEJJQWdGQUNBQkJxR2tadkJRTklaQVVBRUVvQUFFSUpBRUFvQVFBSUpRQUFvUVFBSUpRQUFJVHloVEFBb2F3QUFFSUpBRUFvQVFBSUpRQUFvYVpoOEdGd0FJbXNBQUJDQ1FCQUtBRUFDQ1VBQUtFRUFDQ1VBQUNFRWdDQVVBSUFFRW9BQUVJSkFFQW9BUUFJOVgrb3dMOGxTQTdLTndBQUFBQkpSVTVFcmtKZ2dnPT0iLCAic2l6ZXMiOiAiNTEyeDUxMiIsICJ0eXBlIjogImltYWdlL3BuZyIsICJwdXJwb3NlIjogImFueSJ9XX0=">
+<title>RefLab</title>
+<style>
+:root{color-scheme:dark;--bg:#090b14;--panel:#121629;--panel2:#171c34;--line:#262d4d;--text:#eef1fb;--muted:#8d96b8;--accent:#8b7cff;--accent2:#6ee7f9;--danger:#ff7474}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1200px 600px at 50% -10%,#1c1f45 0%,var(--bg) 60%) fixed;color:var(--text);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.app{max-width:920px;margin:0 auto;padding:max(22px,env(safe-area-inset-top)) 16px 48px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}
+h1{font-size:19px;letter-spacing:.12em;margin:0;background:linear-gradient(90deg,#a78bfa,#6ee7f9);-webkit-background-clip:text;background-clip:text;color:transparent}.status{font-size:11px;color:#9ce3b3;border:1px solid #315d47;border-radius:20px;padding:4px 9px}
+.panel{background:linear-gradient(180deg,#151a31,var(--panel));border:1px solid var(--line);box-shadow:0 8px 28px rgba(0,0,0,.35);border-radius:16px;padding:16px;margin-bottom:14px}
+.panel-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.panel h2{font-size:13px;letter-spacing:.1em;margin:0;color:#dbe7f5}
+.axis{display:flex;justify-content:space-between;color:var(--muted);font-size:11px;margin:0 3px 7px}
+.field{position:relative;background:radial-gradient(ellipse at 50% 40%,#1f2650 0%,#121630 75%);border:1px solid #232a4d;border-radius:12px;overflow:hidden}
+#fieldSvg{display:block;width:100%;height:auto;min-height:210px}
+.legend{font-size:11px;color:var(--muted);text-align:center;margin-top:7px}
+.addrow{display:flex;gap:8px}.addrow input{flex:1;min-width:0}
+input,button{font:inherit}input[type=text],input[type=number]{background:#0d1124;border:1px solid var(--line);color:var(--text);border-radius:9px;padding:10px 11px;min-width:0}
+button{border:1px solid var(--line);border-radius:9px;background:#202744;color:var(--text);padding:9px 12px;cursor:pointer}
+button.primary{background:linear-gradient(135deg,#7c5cff,#2fb8e0);border-color:#8b7cff;color:#fff}button.danger{color:#ff9999;background:transparent}button.small{padding:6px 9px;font-size:12px}
+.meter-list{display:grid;gap:9px}.meter-row{display:grid;grid-template-columns:minmax(75px,130px) 1fr 42px;gap:10px;align-items:center;font-size:12px}
+.meter-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.meter-track{height:9px;border-radius:99px;background:#222a49;overflow:hidden}.meter-fill{height:100%;background:linear-gradient(90deg,#328ab8,#77d1f4);border-radius:99px}
+.instrument-list{display:grid;gap:10px}.instrument{border:1px solid var(--line);border-left:3px solid var(--c,var(--accent));border-radius:12px;padding:13px;background:#0f1328}
+.inst-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}.inst-title{font-weight:650;min-width:0;overflow-wrap:anywhere}
+.actions{display:flex;gap:6px;flex-shrink:0}.control{display:grid;grid-template-columns:64px 1fr 66px;gap:10px;align-items:center;margin:9px 0}
+.control label{font-size:11px;color:var(--muted);letter-spacing:.04em}
+input[type=range]{width:100%;accent-color:var(--c,var(--accent));cursor:pointer}
+.value{width:66px;text-align:right;padding:7px 6px!important;font-size:12px}
+.empty{padding:26px 10px;text-align:center;color:var(--muted);font-size:13px}
+.footer{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center}.hint{font-size:11px;color:var(--muted)}
+.slotbar{display:grid;gap:8px;padding:12px}
+.slotbar .row{display:flex;gap:6px;align-items:center}
+.slotbar .row input{flex:1;min-width:0}
+.slotbar select{flex:1;min-width:0;background:#111722;border:1px solid var(--line);color:var(--text);border-radius:9px;padding:9px 10px;font:inherit}
+.slotbar button:disabled{opacity:.4;cursor:default}
+#slotMsg{min-height:16px}#slotMsg.ok{color:#9ce3b3}#slotMsg.warn{color:#ffb86b}
+#slotMsg.ok{color:#7be3c0}
+.cdot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c);margin-right:8px;box-shadow:0 0 8px var(--c)}
+.swatches{grid-column:2 / 4;display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+.colorrow{grid-template-columns:64px 1fr}.colorrow .swatches{grid-column:2}
+.sw{width:22px;height:22px;padding:0;border-radius:50%;border:2px solid transparent}
+.sw.on{border-color:#fff;box-shadow:0 0 0 2px #0f1328 inset}
+.cpick{width:30px;height:24px;padding:0;border:1px solid var(--line);border-radius:6px;background:transparent;cursor:pointer}
+@media(max-width:520px){input,select,textarea{font-size:16px!important}.app{padding:16px 11px 36px}.panel{padding:13px}.control{grid-template-columns:55px 1fr 58px;gap:7px}.value{width:58px}.meter-row{grid-template-columns:78px 1fr 34px}.top h1{font-size:17px}.control.colorrow{grid-template-columns:55px 1fr}}
+
+select{background:#0d1124;border:1px solid var(--line);color:var(--text);border-radius:9px;padding:10px 11px;font:inherit;min-width:0}
+textarea{width:100%;background:#0d1124;border:1px solid var(--line);color:var(--text);border-radius:9px;padding:9px 10px;font:inherit;resize:none;min-height:46px;line-height:1.45}
+.infogrid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.f{display:grid;gap:5px;font-size:11px;color:var(--muted);letter-spacing:.04em;min-width:0}.f.full{grid-column:1/-1}.f input,.f select{width:100%}
+.nf label{display:block;font-size:12px;color:#b9c2e0;margin:12px 0 5px}.nf:first-child label{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.chip{font-size:12px;padding:6px 11px;border-radius:99px;background:transparent;border:1px solid var(--line)}
+.ruler-wrap{overflow-x:auto;padding-bottom:6px;-webkit-overflow-scrolling:touch}
+.ruler{display:flex;gap:6px;width:max-content;min-width:100%}
+.rsec{flex:0 0 auto;min-width:58px;display:flex;flex-direction:column;gap:4px}
+.rname{font-size:11px;font-weight:650;color:var(--c);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.rcells{display:flex;border-radius:6px;overflow:hidden;border:1px solid var(--c)}
+.rcells i{flex:1;min-width:20px;height:26px;background:var(--c);opacity:.32;border-right:1px solid #090b14}
+.rcells i:nth-child(4n+1){opacity:.5}.rcells i:last-child{border-right:0}
+.rtime{font-size:10px;color:var(--muted)}
+.srow{border:1px solid var(--line);border-left:3px solid var(--c);border-radius:12px;padding:10px;background:#0f1328;margin-bottom:8px}
+.r1,.r2{display:flex;gap:8px;align-items:center}.r1 input{flex:1;min-width:0}
+.r2{margin-top:8px;justify-content:space-between;flex-wrap:wrap}
+.stepper{display:flex;gap:6px;align-items:center;font-size:12px;color:var(--muted)}
+.sbars{width:58px;text-align:center}.stime{font-size:11px;color:var(--muted)}
+.sact{display:flex;gap:5px}
+.rn{flex:1;min-width:0;padding:6px 8px!important;font-size:14px}
+.inst-title{display:flex;align-items:center}
+.headr{display:flex;align-items:center;gap:8px}
+.ichips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.ichip{font-size:12px;padding:5px 10px;border-radius:99px;background:transparent;border:1px solid var(--c);color:var(--c);opacity:.55}
+.ichip.on{background:var(--c);color:#0b0e1c;font-weight:650;opacity:1}
+.ichip.edit{--c:#8d96b8;opacity:1;background:transparent}
+.ihint{font-size:11px;color:var(--muted);margin-top:10px}
+.rdots{display:flex;gap:3px;flex-wrap:wrap;min-height:8px}
+.rdots i{width:7px;height:7px;border-radius:50%;background:var(--c)}
+.slotbar .row select{flex:1}
+</style>
+</head>
+<body>
+<main class="app">
+  <header class="top"><h1>REFLAB</h1><span class="status">AUTO SAVE</span></header>
+
+  <section class="panel slotbar">
+    <div class="row">
+      <select id="songSelect" aria-label="레퍼런스 곡 선택"></select>
+      <button class="small primary" id="songNew" type="button">＋ 새 곡</button>
+      <button class="small danger" id="songDel" type="button">삭제</button>
+    </div>
+    <div class="hint" id="slotMsg"></div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head"><h2>SONG INFO</h2><span class="hint">곡 정보</span></div>
+    <div class="infogrid">
+      <label class="f full">곡명<input id="inTitle" type="text" maxlength="80" placeholder="곡명"></label>
+      <label class="f full">아티스트<input id="inArtist" type="text" maxlength="80" placeholder="아티스트"></label>
+      <label class="f">BPM<input id="inBpm" type="number" min="20" max="400" step="any" inputmode="decimal" placeholder="120"></label>
+      <label class="f">KEY<input id="inKey" type="text" maxlength="12" placeholder="예: Am"></label>
+      <label class="f">박자<select id="inSig"><option>4/4</option><option>3/4</option><option>2/4</option><option>5/4</option><option>6/8</option></select></label>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head"><h2>STEREO FIELD</h2><span class="hint">PAN · WIDTH · VOLUME</span></div>
+    <div class="axis"><span>LEFT</span><span>CENTER</span><span>RIGHT</span></div>
+    <div class="field"><svg id="fieldSvg" viewBox="0 0 700 320" role="img" aria-label="악기별 스테레오 위치 시각화"></svg></div>
+    <div class="legend">가로 = PAN · 세로 = VOLUME (위로 갈수록 큼) · 타원의 폭 = WIDTH</div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head"><h2>VOLUME</h2><span class="hint">상대적 레벨 · 0–100</span></div>
+    <div id="meters" class="meter-list"></div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head"><h2>INSTRUMENTS</h2><div class="headr"><span class="hint" id="count">0 TRACKS</span><button class="small" id="instToggle" type="button" aria-expanded="true">▴ 접기</button></div></div>
+    <form class="addrow" id="addForm">
+      <input id="newName" type="text" placeholder="악기 이름 입력 (예: KICK, PAD)" maxlength="40" aria-label="악기 이름">
+      <button class="primary" type="submit">＋ 추가</button>
+    </form>
+    <div id="instBody">
+      <div style="height:12px"></div>
+      <div id="instruments" class="instrument-list"></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head"><h2>SONG STRUCTURE</h2><div class="headr"><span class="hint" id="structTotal"></span><button class="small" id="structToggle" type="button" aria-expanded="true">▴ 접기</button></div></div>
+    <div class="ruler-wrap" id="ruler"></div>
+    <div id="structEdit">
+      <div class="chips" id="chips"></div>
+      <div id="secList"></div>
+      <datalist id="secNames"></datalist>
+    </div>
+  </section>
+
+  <section class="panel grouphead">
+    <div class="panel-head" style="margin:0"><h2>ANALYSIS NOTES</h2><div class="headr"><span class="hint">곡 분석 전체</span><button class="small" id="grpToggle" type="button" aria-expanded="true">▴ 전체 접기</button></div></div>
+  </section>
+  <div id="analysisGroup">
+  <section class="panel">
+    <div class="panel-head"><h2>MOOD / CONCEPT</h2><div class="headr"><span class="hint">분위기 · 콘셉트</span><button class="small" id="anToggle" type="button" aria-expanded="true">▴ 접기</button></div></div>
+    <div id="analysis"></div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head"><h2>HOOK / CHORUS</h2><div class="headr"><span class="hint">훅 · 코러스</span><button class="small" id="hkToggle" type="button" aria-expanded="true">▴ 접기</button></div></div>
+    <div id="hookbox"></div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head"><h2>MEMORABLE</h2><div class="headr"><span class="hint">기억에 남는 구간</span><button class="small" id="mmToggle" type="button" aria-expanded="true">▴ 접기</button></div></div>
+    <div id="memo"></div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head"><h2>TAKEAWAYS</h2><div class="headr"><span class="hint">정리</span><button class="small" id="twToggle" type="button" aria-expanded="true">▴ 접기</button></div></div>
+    <div id="wrap"></div>
+  </section>
+
+  </div>
+
+  <section class="panel footer">
+    <div class="hint">모든 변경은 이 브라우저에 자동 저장됩니다.</div>
+    <div style="display:flex;gap:7px;flex-wrap:wrap">
+      <button class="small" id="exportBtn" type="button">전체 내보내기</button>
+      <button class="small" id="importBtn" type="button">불러오기</button>
+      <input id="fileInput" type="file" accept="application/json,.json" hidden>
+    </div>
+  </section>
+  <p class="hint">※ PAN·WIDTH·VOLUME은 직접 입력한 값을 시각화하는 노트 도구이며 오디오를 분석하지 않습니다. 구간 시간은 BPM과 박자로 계산한 대략적인 값입니다(BPM은 4분음표 기준).</p>
+</main>
+<script>
+(() => {
+  const KEY = 'reflab-lib-v1';
+  // 최종본 첫 실행 시 이전 테스트 저장 데이터를 모두 지우고 빈 상태로 시작
+  try{['stereo-imager-lib-v3','stereo-imager-notes-v1','stereo-imager-notes-v2','stereo-imager-presets-v1','stereo-imager-presets-v2',
+    'reflab-struct-open','reflab-inst-open','reflab-an-open','reflab-hk-open','reflab-mm-open','reflab-tw-open'].forEach(k=>localStorage.removeItem(k));}catch(e){}
+  const PALETTE = ['#6ee7f9','#a78bfa','#f472b6','#fb923c','#facc15','#4ade80','#38bdf8','#f87171','#2dd4bf','#e879f9'];
+  const TYPES = [['인트로',4,'#38bdf8'],['벌스',8,'#a78bfa'],['프리코러스',4,'#f472b6'],['코러스',8,'#fb923c'],['브릿지',8,'#facc15'],['드롭',8,'#f87171'],['간주',4,'#2dd4bf'],['아웃트로',4,'#94a3b8']];
+  const FIELDS = [['mood','곡의 전체적인 분위기'],['concept','곡이 전달하는 이미지 / 콘셉트']];
+  const MEMO = [['memorable','가장 기억에 남는 구간']];
+  const HOOK = [['hook','훅의 특징'],['addictive','중독성 있는 요소'],['why','기억에 남는 이유']];
+  const WRAP = [['ideas','내 곡에 적용할 수 있는 아이디어'],['unknown','아직 이해하지 못한 부분']];
+  const BEATS = {'4/4':4,'3/4':3,'2/4':2,'5/4':5,'6/8':3};
+  const NOTE_KEYS = [...FIELDS,...MEMO,...HOOK,...WRAP].map(x=>x[0]);
+
+  const $ = id => document.getElementById(id);
+  const clamp = (v,min,max) => Math.max(min,Math.min(max,Number(v)||0));
+  const esc = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const uid = () => (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : 'id-' + Date.now().toString(36) + Math.random().toString(36).slice(2);
+  const pad = n => String(n).padStart(2,'0');
+  const isHex = c => /^#[0-9a-f]{6}$/i.test(c);
+
+  const cleanTrack = (t,i=0) => ({id:String(t.id||uid()),color:isHex(t.color)?t.color:PALETTE[i%PALETTE.length],name:String(t.name||'TRACK').slice(0,40),pan:clamp(t.pan,-100,100),width:clamp(t.width,0,100),vol:clamp(t.vol,0,100)});
+  const cleanSection = s => ({id:String(s.id||uid()),name:String(s.name||'구간').slice(0,30),bars:Math.max(1,Math.min(256,Math.round(Number(s.bars))||4)),color:isHex(s.color)?s.color:'#8b7cff',on:Array.isArray(s.on)?s.on.map(String):[]});
+  const cleanSong = s => {
+    const notes={};NOTE_KEYS.forEach(k=>{notes[k]=String((s.notes&&s.notes[k])||'');});
+    return {id:String(s.id||uid()),title:String(s.title||'').slice(0,80),artist:String(s.artist||'').slice(0,80),
+      bpm:(s.bpm===''||s.bpm==null)?'':clamp(s.bpm,20,400),key:String(s.key||'').slice(0,12),sig:BEATS[s.sig]?s.sig:'4/4',
+      tracks:(Array.isArray(s.tracks)?s.tracks:[]).map(cleanTrack),sections:(Array.isArray(s.sections)?s.sections:[]).map(cleanSection),notes};
+  };
+
+  let lib = {songs:[],current:''}, tracks = [];
+  const song = () => lib.songs.find(s=>s.id===lib.current);
+  const msg = (t,cls='ok') => {const m=$('slotMsg');m.textContent=t;m.className='hint '+cls;};
+  const warn = () => msg('⚠ 이 화면에서는 브라우저 저장이 막혀 있어 새로고침하면 사라집니다. 파일을 Safari 등에서 직접 열어 주세요.','warn');
+  function save(){ try{localStorage.setItem(KEY,JSON.stringify(lib));}catch(e){warn();} }
+  function load(){
+    try{const x=JSON.parse(localStorage.getItem(KEY)||'null');if(x&&Array.isArray(x.songs)){lib.songs=x.songs.map(cleanSong);lib.current=String(x.current||'');}}catch(e){}
+    if(!lib.songs.length)lib.songs.push(cleanSong({}));
+    if(!song())lib.current=lib.songs[0].id;
+  }
+
+  // 두 번 눌러 실행 (팝업 대신)
+  let armed=null,armTimer=null;
+  function twoStep(btn,label,action){
+    if(armed===btn.id){clearTimeout(armTimer);btn.textContent=label;armed=null;action();return;}
+    if(armed){const o=$(armed);if(o)o.textContent=o.dataset.label;}
+    clearTimeout(armTimer);armed=btn.id;btn.dataset.label=label;btn.textContent='한 번 더 누르기';
+    armTimer=setTimeout(()=>{btn.textContent=label;armed=null;},3000);
+  }
+
+  /* ---------- 곡 목록 ---------- */
+  function renderSongSelect(){
+    $('songSelect').innerHTML=lib.songs.map(s=>`<option value="${esc(s.id)}">${esc(s.title||'제목 없음')}${s.artist?' – '+esc(s.artist):''}</option>`).join('');
+    $('songSelect').value=lib.current;
+  }
+  const grow = el => {el.style.height='auto';el.style.height=Math.max(46,el.scrollHeight+2)+'px';};
+  function loadInputs(){
+    const s=song();
+    $('inTitle').value=s.title;$('inArtist').value=s.artist;$('inBpm').value=s.bpm;$('inKey').value=s.key;$('inSig').value=s.sig;
+    document.querySelectorAll('[data-note]').forEach(el=>{el.value=s.notes[el.dataset.note]||'';grow(el);});
+  }
+  function openSong(id){
+    if(!lib.songs.some(s=>s.id===id))return;
+    lib.current=id;tracks=song().tracks;
+    loadInputs();renderSongSelect();renderTracks();renderSecList();save();
+  }
+  $('songSelect').addEventListener('change',e=>openSong(e.target.value));
+  $('songNew').addEventListener('click',()=>{const s=cleanSong({});lib.songs.unshift(s);openSong(s.id);$('inTitle').focus();msg('새 곡을 만들었어요. 변경은 자동 저장됩니다.');});
+  $('songDel').addEventListener('click',e=>twoStep(e.currentTarget,'삭제',()=>{
+    lib.songs=lib.songs.filter(s=>s.id!==lib.current);
+    if(!lib.songs.length)lib.songs.push(cleanSong({}));
+    openSong(lib.songs[0].id);msg('삭제했어요.');
+  }));
+
+  [['inTitle','title'],['inArtist','artist'],['inKey','key']].forEach(([id,k])=>$(id).addEventListener('input',e=>{song()[k]=e.target.value;save();renderSongSelect();}));
+  $('inBpm').addEventListener('input',e=>{const v=e.target.value;song().bpm=v===''?'':clamp(v,20,400);save();updateSecTimes();});
+  $('inSig').addEventListener('change',e=>{song().sig=e.target.value;save();updateSecTimes();});
+
+  /* ---------- 분석 / 정리 입력 ---------- */
+  const noteHtml = list => list.map(([k,l])=>`<div class="nf"><label for="n_${k}">${l}</label><textarea id="n_${k}" data-note="${k}" rows="2"></textarea></div>`).join('');
+  $('analysis').innerHTML=noteHtml(FIELDS);$('memo').innerHTML=noteHtml(MEMO);$('hookbox').innerHTML=noteHtml(HOOK);$('wrap').innerHTML=noteHtml(WRAP);
+  document.addEventListener('input',e=>{
+    const el=e.target;if(!el.matches||!el.matches('[data-note]'))return;
+    song().notes[el.dataset.note]=el.value;grow(el);save();
+  });
+
+  /* ---------- 악기 (PAN / WIDTH / VOLUME) ---------- */
+  function addTrack(name){
+    const clean=name.trim();if(!clean)return;
+    tracks.push({id:uid(),color:PALETTE[tracks.length%PALETTE.length],name:clean.slice(0,40),pan:0,width:50,vol:75});save();renderTracks();
+  }
+  function renderTracks(){
+    $('count').textContent=`${tracks.length} TRACK${tracks.length===1?'':'S'}`;
+    renderField();renderMeters();renderControls();syncStructure();
+  }
+  function syncStructure(){
+    if(document.activeElement&&$('secList').contains(document.activeElement))renderRuler();else renderSecList();
+  }
+  function renderField(){
+    const svg=$('fieldSvg'),W=700,H=320,padT=30,padB=22,span=H-padT-padB;
+    svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+    const yOf=v=>padT+(100-v)/100*span;
+    let out='';
+    for(let i=0;i<=4;i++){const x=35+i*(W-70)/4;out+=`<line x1="${x}" y1="8" x2="${x}" y2="${H-8}" stroke="#a9b8ca" opacity="${i===2?.36:.12}" stroke-dasharray="${i===2?'5 5':'3 7'}"/>`;}
+    [0,25,50,75,100].forEach(v=>{const y=yOf(v);out+=`<line x1="30" y1="${y}" x2="${W-8}" y2="${y}" stroke="#a9b8ca" opacity="${v===50?.22:.1}" stroke-dasharray="3 7"/><text x="6" y="${y+4}" fill="#7f8da1" font-size="10">${v}</text>`;});
+    if(!tracks.length){out+=`<text x="350" y="${H/2}" fill="#9ba8bb" text-anchor="middle" font-size="16">악기를 추가해 주세요</text>`;}
+    tracks.forEach(t=>{
+      const y=yOf(t.vol),cx=350+t.pan*2.95,rx=5+t.width*1.22,c=t.color;
+      const label=esc(t.name.length>14?t.name.slice(0,13)+'…':t.name);
+      out+=`<ellipse cx="${cx}" cy="${y}" rx="${rx}" ry="10" fill="${c}" opacity=".22"/>`;
+      out+=`<line x1="${cx-rx}" y1="${y}" x2="${cx+rx}" y2="${y}" stroke="${c}" opacity=".6" stroke-width="1.5"/>`;
+      out+=`<circle cx="${cx}" cy="${y}" r="5.5" fill="${c}" stroke="#14202b" stroke-width="2"/>`;
+      const ly=y<padT+8?y+22:y-14;
+      out+=`<text x="${Math.max(30,Math.min(W-30,cx))}" y="${ly}" fill="${c}" font-size="11" text-anchor="middle">${label}</text>`;
+    });
+    svg.innerHTML=out;
+  }
+  function renderMeters(){
+    $('meters').innerHTML=tracks.length?tracks.map(t=>`<div class="meter-row"><span class="meter-name" title="${esc(t.name)}">${esc(t.name)}</span><div class="meter-track"><div class="meter-fill" style="width:${t.vol}%;background:linear-gradient(90deg,${t.color}55,${t.color})"></div></div><span style="text-align:right;font-variant-numeric:tabular-nums">${t.vol}</span></div>`).join(''):`<div class="empty">악기를 추가하면 볼륨 미터가 표시됩니다.</div>`;
+  }
+  function renderControls(){
+    $('instruments').innerHTML=tracks.length?tracks.map(t=>`
+      <article class="instrument" data-id="${t.id}" style="--c:${t.color}">
+        <div class="inst-head"><div class="inst-title"><span class="cdot"></span><span class="tname">${esc(t.name)}</span></div><div class="actions">
+          <button class="small rename" type="button">이름 수정</button><button class="small danger delete" type="button">삭제</button>
+        </div></div>
+        ${colorRow(t)}${control(t,'pan','PAN',-100,100)}${control(t,'width','WIDTH',0,100)}${control(t,'vol','VOLUME',0,100)}
+      </article>`).join(''):`<div class="empty">등록된 악기가 없습니다.<br>위 입력창에서 악기 이름을 추가하면<br>스테레오 필드에도 바로 나타납니다.</div>`;
+  }
+  function colorRow(t){
+    return `<div class="control colorrow"><label>COLOR</label><div class="swatches">${PALETTE.map(c=>`<button type="button" class="sw${c.toLowerCase()===t.color.toLowerCase()?' on':''}" data-color="${c}" style="background:${c}" aria-label="색상 ${c}"></button>`).join('')}<input type="color" class="cpick" value="${t.color}" aria-label="${esc(t.name)} 사용자 색상"></div></div>`;
+  }
+  function control(t,key,label,min,max){
+    return `<div class="control"><label>${label}</label><input type="range" min="${min}" max="${max}" step="1" value="${t[key]}" data-key="${key}" aria-label="${esc(t.name)} ${label}"><input class="value" type="number" min="${min}" max="${max}" step="1" value="${t[key]}" data-key="${key}" aria-label="${esc(t.name)} ${label} 값"></div>`;
+  }
+  function setColor(card,t,c){
+    t.color=c;card.style.setProperty('--c',c);
+    card.querySelectorAll('.sw').forEach(b=>b.classList.toggle('on',b.dataset.color.toLowerCase()===c.toLowerCase()));
+    const pk=card.querySelector('.cpick');if(pk&&pk.value!==c)pk.value=c;
+    save();renderField();renderMeters();syncStructure();
+  }
+  $('addForm').addEventListener('submit',e=>{e.preventDefault();addTrack($('newName').value);$('newName').value='';$('newName').focus();});
+  $('instruments').addEventListener('input',e=>{
+    const el=e.target;
+    if(el.matches('.cpick')){const card=el.closest('[data-id]'),t=tracks.find(x=>x.id===card.dataset.id);if(t)setColor(card,t,el.value);return;}
+    if(!el.matches('[data-key]'))return;
+    const card=el.closest('[data-id]'),t=tracks.find(x=>x.id===card.dataset.id);if(!t)return;
+    const key=el.dataset.key,min=key==='pan'?-100:0,v=clamp(el.value,min,100);
+    t[key]=v;
+    card.querySelectorAll(`[data-key="${key}"]`).forEach(x=>{if(x!==el)x.value=v;});
+    save();renderField();renderMeters();
+  });
+  $('instruments').addEventListener('change',e=>{
+    const el=e.target;if(!el.matches('input[type=number][data-key]'))return;
+    const card=el.closest('[data-id]'),t=tracks.find(x=>x.id===card.dataset.id);if(!t)return;
+    const key=el.dataset.key;t[key]=clamp(el.value,key==='pan'?-100:0,100);save();renderTracks();
+  });
+  $('instruments').addEventListener('click',e=>{
+    const card=e.target.closest('[data-id]');if(!card)return;
+    const idx=tracks.findIndex(t=>t.id===card.dataset.id);if(idx<0)return;
+    const sw=e.target.closest('.sw');if(sw){setColor(card,tracks[idx],sw.dataset.color);return;}
+    if(e.target.closest('.delete')){tracks.splice(idx,1);save();renderTracks();return;}
+    if(e.target.closest('.rename')){
+      const title=card.querySelector('.inst-title');
+      title.innerHTML=`<span class="cdot"></span><input class="rn" type="text" maxlength="40" value="${esc(tracks[idx].name)}" aria-label="악기 이름 수정">`;
+      const rn=title.querySelector('.rn');rn.focus();rn.select();
+    }
+  });
+  $('instruments').addEventListener('focusout',e=>{
+    const el=e.target;if(!el.matches('.rn')||el.dataset.done)return;el.dataset.done='1';
+    const card=el.closest('[data-id]'),t=card&&tracks.find(x=>x.id===card.dataset.id);
+    if(t&&el.value.trim())t.name=el.value.trim().slice(0,40);
+    save();renderTracks();
+  });
+  $('instruments').addEventListener('keydown',e=>{if(e.target.matches('.rn')&&e.key==='Enter'){e.preventDefault();e.target.blur();}});
+
+  /* ---------- 곡 구성 (마디 칸 + 시간) ---------- */
+  const barSec = () => {const b=Number(song().bpm);return b>0?BEATS[song().sig]*60/b:0;};
+  const fmt = t => {t=Math.round(t);return `${Math.floor(t/60)}:${pad(t%60)}`;};
+  function renderRuler(){
+    const s=song(),bs=barSec();let bar=0;
+    $('ruler').innerHTML=s.sections.length?`<div class="ruler">${s.sections.map(sec=>{
+      const start=bar;bar+=sec.bars;
+      return `<div class="rsec" style="--c:${sec.color}"><div class="rname">${esc(sec.name)} ${sec.bars}마디</div><div class="rcells">${'<i></i>'.repeat(sec.bars)}</div><div class="rtime">${bs?'~'+fmt(start*bs):'마디 '+(start+1)}</div><div class="rdots">${tracks.filter(t=>sec.on.includes(t.id)).map(t=>`<i style="--c:${t.color}" title="${esc(t.name)}"></i>`).join('')}</div></div>`;
+    }).join('')}</div>`:`<div class="empty">아래 버튼으로 구간을 추가해 보세요.</div>`;
+    $('structTotal').textContent=bar?`총 ${bar}마디${bs?' · 약 '+fmt(bar*bs):' · BPM을 입력하면 시간 표시'}`:'';
+  }
+  function updateSecTimes(){
+    const s=song(),bs=barSec();let bar=0;
+    document.querySelectorAll('#secList .srow').forEach((row,i)=>{
+      const sec=s.sections[i];if(!sec)return;
+      row.querySelector('.stime').textContent=bs?`약 ${fmt(bar*bs)} 시작 · 길이 약 ${fmt(sec.bars*bs)}`:`마디 ${bar+1}~${bar+sec.bars}`;
+      bar+=sec.bars;
+    });
+    renderRuler();
+  }
+  const editing = new Set();
+  function chipsHtml(sec){
+    if(!tracks.length)return `<div class="ihint">위 INSTRUMENTS에서 악기를 추가하면 여기서 구간별로 선택할 수 있어요.</div>`;
+    const ed=editing.has(sec.id),active=tracks.filter(t=>sec.on.includes(t.id)),list=ed?tracks:active;
+    const chip=t=>`<button type="button" class="ichip${sec.on.includes(t.id)?' on':''}" data-tid="${t.id}" style="--c:${t.color}">${esc(t.name)}</button>`;
+    return `<div class="ichips">${list.map(chip).join('')}<button type="button" class="ichip edit" data-edit="1">${ed?'✓ 완료':(active.length?'✎ 편집':'＋ 악기 선택')}</button></div>`;
+  }
+  function renderSecList(){
+    $('secList').innerHTML=song().sections.map(sec=>`
+      <div class="srow" data-sid="${sec.id}" style="--c:${sec.color}">
+        <div class="r1"><input class="sname" type="text" list="secNames" maxlength="30" value="${esc(sec.name)}" aria-label="구간 이름">
+          <div class="sact"><button class="small up" type="button" aria-label="위로">↑</button><button class="small dn" type="button" aria-label="아래로">↓</button><button class="small danger del" type="button" aria-label="삭제">✕</button></div></div>
+        <div class="r2"><div class="stepper"><button class="small bm" type="button" aria-label="마디 줄이기">−</button><input class="sbars" type="number" min="1" max="256" step="1" inputmode="numeric" value="${sec.bars}" aria-label="마디 수"><button class="small bp" type="button" aria-label="마디 늘리기">＋</button><span>마디</span></div><span class="stime"></span></div>
+        ${chipsHtml(sec)}
+      </div>`).join('');
+    updateSecTimes();
+  }
+  $('chips').innerHTML=TYPES.map(([n,b,c])=>`<button type="button" class="chip" data-type="${n}" style="border-color:${c};color:${c}">＋ ${n}</button>`).join('')+`<button type="button" class="chip" data-type="">＋ 직접 입력</button>`;
+  $('secNames').innerHTML=TYPES.map(t=>`<option value="${t[0]}">`).join('');
+  $('chips').addEventListener('click',e=>{
+    const b=e.target.closest('.chip');if(!b)return;
+    const ty=TYPES.find(t=>t[0]===b.dataset.type);
+    const prev=song().sections[song().sections.length-1],on=prev?[...prev.on]:[];
+    song().sections.push(ty?{id:uid(),name:ty[0],bars:ty[1],color:ty[2],on}:{id:uid(),name:'구간',bars:4,color:'#8b7cff',on});
+    save();renderSecList();$('ruler').scrollLeft=$('ruler').scrollWidth;
+  });
+  $('secList').addEventListener('input',e=>{
+    const row=e.target.closest('[data-sid]');if(!row)return;
+    const sec=song().sections.find(x=>x.id===row.dataset.sid);if(!sec)return;
+    if(e.target.matches('.sname')){
+      sec.name=e.target.value.slice(0,30);
+      const ty=TYPES.find(t=>t[0]===sec.name.trim());if(ty){sec.color=ty[2];row.style.setProperty('--c',ty[2]);}
+    }else if(e.target.matches('.sbars')){
+      const v=Math.round(Number(e.target.value));if(!(v>=1))return;sec.bars=Math.min(256,v);
+    }else return;
+    save();updateSecTimes();
+  });
+  $('secList').addEventListener('click',e=>{
+    const row=e.target.closest('[data-sid]');if(!row)return;
+    const arr=song().sections,i=arr.findIndex(x=>x.id===row.dataset.sid);if(i<0)return;
+    const chip=e.target.closest('.ichip');
+    if(chip&&chip.dataset.edit){
+      if(editing.has(arr[i].id))editing.delete(arr[i].id);else editing.add(arr[i].id);
+      renderSecList();return;
+    }
+    if(chip){
+      if(!editing.has(arr[i].id))return;
+      const on=arr[i].on,k=on.indexOf(chip.dataset.tid);
+      if(k>=0)on.splice(k,1);else on.push(chip.dataset.tid);
+      chip.classList.toggle('on',k<0);save();renderRuler();return;
+    }
+    if(e.target.closest('.bm'))arr[i].bars=Math.max(1,arr[i].bars-1);
+    else if(e.target.closest('.bp'))arr[i].bars=Math.min(256,arr[i].bars+1);
+    else if(e.target.closest('.up')){if(i>0)[arr[i-1],arr[i]]=[arr[i],arr[i-1]];}
+    else if(e.target.closest('.dn')){if(i<arr.length-1)[arr[i+1],arr[i]]=[arr[i],arr[i+1]];}
+    else if(e.target.closest('.del'))arr.splice(i,1);
+    else return;
+    save();renderSecList();
+  });
+
+  function collapsible(btnId,bodyId,key){
+    let open=true;try{open=localStorage.getItem(key)!=='0';}catch(e){}
+    const btn=$(btnId),body=$(bodyId);
+    const apply=()=>{body.hidden=!open;if(open)body.querySelectorAll('[data-note]').forEach(grow);btn.textContent=btnId==='grpToggle'?(open?'▴ 전체 접기':'▾ 전체 펼치기'):(open?'▴ 접기':'▾ 펼치기');btn.setAttribute('aria-expanded',String(open));};
+    btn.addEventListener('click',()=>{open=!open;try{localStorage.setItem(key,open?'1':'0');}catch(e){}apply();});
+    apply();
+  }
+  collapsible('structToggle','structEdit','reflab-ui-struct');
+  collapsible('instToggle','instBody','reflab-ui-inst');
+  collapsible('anToggle','analysis','reflab-ui-an');
+  collapsible('hkToggle','hookbox','reflab-ui-hk');
+  collapsible('mmToggle','memo','reflab-ui-mm');
+  collapsible('twToggle','wrap','reflab-ui-tw');
+  collapsible('grpToggle','analysisGroup','reflab-ui-grp');
+
+  /* ---------- 내보내기 / 불러오기 ---------- */
+  $('exportBtn').addEventListener('click',()=>{
+    const blob=new Blob([JSON.stringify({version:3,songs:lib.songs},null,2)],{type:'application/json'});
+    const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='reflab-library.json';a.click();URL.revokeObjectURL(a.href);
+  });
+  $('importBtn').addEventListener('click',()=>$('fileInput').click());
+  $('fileInput').addEventListener('change',async e=>{
+    const file=e.target.files[0];if(!file)return;
+    try{
+      const data=JSON.parse(await file.text());let incoming=[];
+      if(data&&Array.isArray(data.songs))incoming=data.songs.map(s=>cleanSong({...s,id:uid()}));
+      else{
+        const arr=Array.isArray(data)?data:(data&&data.tracks);
+        if(Array.isArray(arr))incoming.push(cleanSong({title:'가져온 작업',tracks:arr}));
+        if(data&&Array.isArray(data.presets))data.presets.forEach(p=>{if(p&&Array.isArray(p.tracks))incoming.push(cleanSong({title:p.name,tracks:p.tracks}));});
+      }
+      if(!incoming.length)throw Error();
+      lib.songs.unshift(...incoming);openSong(incoming[0].id);msg(`${incoming.length}곡을 불러왔어요 ✓`);
+    }catch(err){msg('올바른 파일이 아닙니다.','warn');}
+    e.target.value='';
+  });
+
+  load();tracks=song().tracks;
+  loadInputs();renderSongSelect();renderTracks();renderSecList();
+  try{localStorage.setItem('_t','1');localStorage.removeItem('_t');}catch(e){warn();}
+  save();
+})();
+</script>
+</body>
+</html>
